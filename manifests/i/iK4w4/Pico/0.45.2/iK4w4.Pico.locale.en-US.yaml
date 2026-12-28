@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: iK4w4.Pico
+PackageVersion: 0.45.2
+PackageLocale: en-US
+Publisher: iK4w4
+PublisherUrl: https://github.com/iK4w4
+PublisherSupportUrl: https://t.me/AskKawaBot
+Author: iK4w4
+PackageName: Pico
+PackageUrl: https://github.com/iK4w4/Pico
+License: MIT
+LicenseUrl: https://github.com/iK4w4/Pico/blob/HEAD/LICENSE
+Copyright: Copyright (c) 2026 iK4w4
+ShortDescription: Portable browser for Windows with local-server discovery, live reload, and ad blocking
+Description: |-
+  Pico is a portable browser for Windows in a single exe, made for local development and everyday browsing. Running local dev servers appear as cards on the start page, and local HTML files are served from a loopback-only server with live reload. It has movable tabs with session restore, the Shield for ad and tracker blocking, a download manager with pause and resume, bookmarks and history with import and export, and 16 themes. No accounts, no sync, no telemetry, and no extensions. Pico uses the Microsoft Edge WebView2 Runtime, which ships with Windows 11 and recent Windows 10. A WinGet install keeps its data in %LOCALAPPDATA%\Pico, outside the folder WinGet manages, and updates with winget upgrade.
+Moniker: pico
+Tags:
+- browser
+- web-browser
+- local-development
+- localhost
+- live-reload
+- ad-blocking
+- download-manager
+- bookmarks
+- portable
+ReleaseNotesUrl: https://github.com/iK4w4/Pico/releases/tag/0.45.2
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
